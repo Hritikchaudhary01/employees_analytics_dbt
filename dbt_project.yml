@@ -1,0 +1,23 @@
+name: employee_analytics_dbt
+profile: employee_analytics_dbt
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  employee_analytics_dbt:
+    +schema: raw
+
+models:
+  employee_analytics_dbt:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

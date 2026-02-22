@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: dim_employees
+    description: "Employee dimension table"
+    columns:
+      - name: emp_id
+        tests:
+          - not_null
+          - unique
+
+      - name: department
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['IT', 'HR', 'FINANCE', 'SALES', 'MARKETING']

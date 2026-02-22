@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: employee_analytics_platform
+    schema: raw
+    tables:
+      - name: employees_raw
+        description: "Raw employee data loaded from CSV files"

@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: fact_employee_compensation
+    description: "Employee salary fact table"
+    columns:
+      - name: emp_id
+        tests:
+          - not_null
